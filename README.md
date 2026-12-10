@@ -1,3 +1,13 @@
+# Edit Change Log
+Liberation RX exdited by ProstoRoma
+Required Mods: ACE, ACM(OR KAT), Aegis, JCA
+(Modpack(Google Drive))[https://drive.google.com/drive/folders/1K0l_baNroT2lx7IWuzA8u-06CfTEABxi?usp=drive_link]  
+Changes:
+Custom Bluefor
+Custom Arsenal
+Custom Opfore side
+Customized side missions: VIP,
+
 # Liberation RX (en)
 
 ## ARMA-3 Liberation RX - Extended Version

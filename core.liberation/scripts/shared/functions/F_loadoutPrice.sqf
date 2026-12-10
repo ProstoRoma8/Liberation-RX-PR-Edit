@@ -4,6 +4,7 @@ if (GRLIB_free_loadout) exitWith {0};
 
 // item name MUST be lowercase
 private _fixed_price = LOADOUT_fixed_price + [
+	["drnp_ar2p", 10]
 	//["launch_o_vorona_brown_f" , 200]
 ];
 
@@ -25,7 +26,10 @@ private _expensive_items = LOADOUT_expensive_items + [
 	"titan_at",
 	"titan_ap",
 	"vorona_he",
-	"vorona_heat"
+	"vorona_heat",
+	// #SPIKE
+	"ace_spike_launcher",
+	"ace_spike_lr"
 ];
 
 private _free_items = LOADOUT_free_items + [
@@ -40,7 +44,20 @@ private _free_items = LOADOUT_free_items + [
 	"itemgps",
 	"itemradio",
 	"itemcompass",
-	"itemwatch"
+	"itemwatch",
+
+// #Medical 
+	"acm_iv_14g",
+	"acm_iv_16g",
+	"acm_accuvac",
+	"acm_vial_adenosine",
+	"acm_vial_amiodarone",
+	"acm_ammoniainhalant",
+	"acm_vial_atropine",
+	"acm_aed",
+	"acm_bvm","acm_bloodbag_on_250","acm_bloodbag_on_500","acm_vial_calciumchloride","acm_chesttubekit","acm_crickit","acm_elasticwrap","acm_suctionbag","acm_vial_epinephrine","acm_vial_ertapenem","acm_vial_esmolol","acm_io_ez","acm_lozenge_fentanyl","acm_vial_fentanyl","acm_fieldbloodtransfusionkit_250","acm_fieldbloodtransfusionkit_500","acm_igel","acm_vial_ketamine","acm_vial_lidocaine","acm_vial_morphine","acm_spray_naloxone","acm_ncdkit","acm_npa","acm_opa","acm_paracetamol","acm_inhaler_penthrox","acm_pocketbvm","acm_pressurebandage","acm_pressurecuff","acm_pulseoximeter","acm_samsplint","acm_syringe_10","acm_syringe_1","acm_syringe_3","acm_syringe_5","acm_vial_txa","acm_thoracostomykit","acm_chestseal","acm_emergencytraumadressing","acm_io_fast","acm_gasmaskfilter","acm_autoinjector_midazolam","acm_vial_ondansetron","acm_oxygentank_425","acm_stethoscope","acm_autoinjector_atna","acm_bloodbag_on_1000"
+
+
 ];
 
 // functions

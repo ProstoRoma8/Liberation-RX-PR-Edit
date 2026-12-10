@@ -167,7 +167,7 @@ GRLIB_PARAM_OptionDescriptionKey = "OptionDescriptions";
 
 _Mission_Params = [
     [GRLIB_PARAM_introductionKey, createHashMapFromArray [
-        [GRLIB_PARAM_ValueKey, 1],
+        [GRLIB_PARAM_ValueKey, 0],
         [GRLIB_PARAM_NameKey, localize "STR_PARAMS_INTRO"],
         [GRLIB_PARAM_OptionLabelKey, [localize "STR_PARAMS_DISABLED", localize "STR_PARAMS_ENABLED"]],
         [GRLIB_PARAM_OptionValuesKey, [0, 1]],
@@ -179,7 +179,7 @@ _Mission_Params = [
         ]]
     ]],
     [GRLIB_PARAM_DeploymentCinematic, createHashMapFromArray [
-        [GRLIB_PARAM_ValueKey, 1],
+        [GRLIB_PARAM_ValueKey, 0],
         [GRLIB_PARAM_NameKey, localize "STR_PARAMS_DEPLOYMENTCAMERA"],
         [GRLIB_PARAM_OptionLabelKey, [localize "STR_PARAMS_DISABLED", localize "STR_PARAMS_ENABLED"]],
         [GRLIB_PARAM_OptionValuesKey, [0, 1]],
@@ -205,7 +205,7 @@ _Mission_Params = [
         ]]
     ]],
     [GRLIB_PARAM_Difficulty, createHashMapFromArray [
-        [GRLIB_PARAM_ValueKey, 1],
+        [GRLIB_PARAM_ValueKey, 1.5],
         [GRLIB_PARAM_NameKey, localize "STR_PARAMS_DIFFICULTY"],
         [GRLIB_PARAM_OptionLabelKey, [
             localize "STR_PARAMS_DIFFICULTY1",
@@ -334,7 +334,7 @@ _Mission_Params = [
         ]]
     ]],
     [GRLIB_PARAM_ShowBlufor, createHashMapFromArray [
-        [GRLIB_PARAM_ValueKey, 2],
+        [GRLIB_PARAM_ValueKey, 0],
         [GRLIB_PARAM_NameKey, localize "STR_BLUFORMARK"],
         [GRLIB_PARAM_OptionLabelKey, [
             localize "STR_PARAMS_DISABLED",
@@ -351,7 +351,7 @@ _Mission_Params = [
         ]]
     ]],
     [GRLIB_PARAM_Weather, createHashMapFromArray [
-        [GRLIB_PARAM_ValueKey, 1],
+        [GRLIB_PARAM_ValueKey, 0],
         [GRLIB_PARAM_NameKey, localize "STR_WEATHER_PARAM"],
         [GRLIB_PARAM_OptionLabelKey, [
             localize "STR_PARAMS_DISABLED",
@@ -480,7 +480,7 @@ _Mission_Params = [
         ]]
     ]],
     [GRLIB_PARAM_HaloJump, createHashMapFromArray [
-        [GRLIB_PARAM_ValueKey, 1],
+        [GRLIB_PARAM_ValueKey, 0],
         [GRLIB_PARAM_NameKey, localize "STR_HALO_PARAM"],
         [GRLIB_PARAM_OptionLabelKey, [
             localize "STR_PARAMS_DISABLED",
@@ -505,7 +505,7 @@ _Mission_Params = [
         ]]
     ]],
     [GRLIB_PARAM_Patrols, createHashMapFromArray [
-        [GRLIB_PARAM_ValueKey, 1],
+        [GRLIB_PARAM_ValueKey, 0.5],
         [GRLIB_PARAM_NameKey, localize "STR_PARAMS_PATROLS"],
         [GRLIB_PARAM_OptionLabelKey, [
             localize "STR_PARAMS_DISABLED",
@@ -524,7 +524,7 @@ _Mission_Params = [
         ]]
     ]],
     [GRLIB_PARAM_Civilians, createHashMapFromArray [
-        [GRLIB_PARAM_ValueKey, 1],
+        [GRLIB_PARAM_ValueKey, 0.5],
         [GRLIB_PARAM_NameKey, localize "STR_PARAMS_CIVILIANS"],
         [GRLIB_PARAM_OptionLabelKey, [
             localize "STR_PARAMS_DISABLED",
@@ -543,7 +543,7 @@ _Mission_Params = [
         ]]
     ]],
     [GRLIB_PARAM_Wildlife, createHashMapFromArray [
-        [GRLIB_PARAM_ValueKey, 1],
+        [GRLIB_PARAM_ValueKey, 0],
         [GRLIB_PARAM_NameKey, localize "STR_PARAM_WILDLIFE"],
         [GRLIB_PARAM_OptionLabelKey, [localize "STR_PARAMS_DISABLED", localize "STR_PARAMS_ENABLED"]],
         [GRLIB_PARAM_OptionValuesKey, [0,1]],
@@ -613,7 +613,7 @@ _Mission_Params = [
         ]]
     ]],
     [GRLIB_PARAM_MineProbability, createHashMapFromArray [
-        [GRLIB_PARAM_ValueKey, 100],
+        [GRLIB_PARAM_ValueKey, 75],
         [GRLIB_PARAM_NameKey, localize "STR_MINE_PROBABILITY"],
         [GRLIB_PARAM_OptionLabelKey, [localize "STR_PARAMS_DISABLED","5%","10%","15%","25%","50%","75%","100%"]],
         [GRLIB_PARAM_OptionValuesKey, [0,5,10,15,25,50,75,100]],
@@ -686,7 +686,7 @@ _Mission_Params = [
         ]]
     ]],
     [GRLIB_PARAM_Fatigue, createHashMapFromArray [
-        [GRLIB_PARAM_ValueKey, 0],
+        [GRLIB_PARAM_ValueKey, 1],
         [GRLIB_PARAM_NameKey, localize "STR_PARAMS_FATIGUE"],
         [GRLIB_PARAM_OptionLabelKey, [localize "STR_PARAMS_DISABLED", localize "STR_PARAMS_ENABLED"]],
         [GRLIB_PARAM_OptionValuesKey, [0,1]],
@@ -698,7 +698,7 @@ _Mission_Params = [
         ]]
     ]],
     [GRLIB_PARAM_PAR_Revive, createHashMapFromArray [
-        [GRLIB_PARAM_ValueKey, 1],
+        [GRLIB_PARAM_ValueKey, 0],
         [GRLIB_PARAM_NameKey, localize "STR_PARAMS_PAR_REVIVE"],
         [GRLIB_PARAM_OptionLabelKey, [
             localize "STR_PARAMS_DISABLED",
@@ -757,7 +757,7 @@ _Mission_Params = [
         ]]
     ]],
     [GRLIB_PARAM_PAR_Grave, createHashMapFromArray [
-        [GRLIB_PARAM_ValueKey, 1],
+        [GRLIB_PARAM_ValueKey, 0],
         [GRLIB_PARAM_NameKey, localize "STR_PARAMS_PAR_GRAVE"],
         [GRLIB_PARAM_OptionLabelKey, [localize "STR_PARAMS_DISABLED", localize "STR_PARAMS_ENABLED"]],
         [GRLIB_PARAM_OptionValuesKey, [0,1]],
@@ -794,7 +794,7 @@ _Mission_Params = [
         ]]
     ]],
     [GRLIB_PARAM_SquadSize, createHashMapFromArray [
-        [GRLIB_PARAM_ValueKey, 2],
+        [GRLIB_PARAM_ValueKey, 1],
         [GRLIB_PARAM_NameKey, localize "STR_PARAM_SQUAD_SIZE_START"],
         [GRLIB_PARAM_OptionLabelKey, ["0","1","2","3","4","5","6"]],
         [GRLIB_PARAM_OptionValuesKey, [0,1,2,3,4,5,6]],
@@ -811,7 +811,7 @@ _Mission_Params = [
         ]]
     ]],
     [GRLIB_PARAM_MaxSquadSize, createHashMapFromArray [
-        [GRLIB_PARAM_ValueKey, 5],
+        [GRLIB_PARAM_ValueKey, 3],
         [GRLIB_PARAM_NameKey, localize "STR_PARAM_SQUAD_SIZE"],
         [GRLIB_PARAM_OptionLabelKey, ["0","1","2","3","4","5","6","7","8","9","10"]],
         [GRLIB_PARAM_OptionValuesKey, [0,1,2,3,4,5,6,7,8,9,10]],
@@ -856,7 +856,7 @@ _Mission_Params = [
         ]]
     ]],
     [GRLIB_PARAM_MaxSpawnPoint, createHashMapFromArray [
-        [GRLIB_PARAM_ValueKey, 3],
+        [GRLIB_PARAM_ValueKey, 2],
         [GRLIB_PARAM_NameKey, localize "STR_PARAM_SPAWN_MAX"],
         [GRLIB_PARAM_OptionLabelKey, ["1","2","3","4","5","6"]],
         [GRLIB_PARAM_OptionValuesKey, [1,2,3,4,5,6]],
@@ -885,7 +885,7 @@ _Mission_Params = [
         ]]
     ]],
     [GRLIB_PARAM_PlatoonView, createHashMapFromArray [
-        [GRLIB_PARAM_ValueKey, 0],
+        [GRLIB_PARAM_ValueKey, 2],
         [GRLIB_PARAM_NameKey, localize "STR_GUI_PLATOON"],
         [GRLIB_PARAM_OptionLabelKey, [localize "STR_PARAMS_USER_DEF", localize "STR_PARAMS_ENABLED", localize "STR_PARAMS_DISABLED"]],
         [GRLIB_PARAM_OptionValuesKey, [0,1,2]],
@@ -898,7 +898,7 @@ _Mission_Params = [
         ]]
     ]],
     [GRLIB_PARAM_NameTags, createHashMapFromArray [
-        [GRLIB_PARAM_ValueKey, 0],
+        [GRLIB_PARAM_ValueKey, 2],
         [GRLIB_PARAM_NameKey, localize "STR_GUI_NAMETAG"],
         [GRLIB_PARAM_OptionLabelKey, [localize "STR_PARAMS_USER_DEF", localize "STR_PARAMS_ENABLED", localize "STR_PARAMS_DISABLED"]],
         [GRLIB_PARAM_OptionValuesKey, [0,1,2]],
@@ -911,7 +911,7 @@ _Mission_Params = [
         ]]
     ]],
     [GRLIB_PARAM_MapMarkers, createHashMapFromArray [
-        [GRLIB_PARAM_ValueKey, 0],
+        [GRLIB_PARAM_ValueKey, 2],
         [GRLIB_PARAM_NameKey, localize "STR_GUI_TEAM"],
         [GRLIB_PARAM_OptionLabelKey, [localize "STR_PARAMS_USER_DEF", localize "STR_PARAMS_ENABLED", localize "STR_PARAMS_DISABLED"]],
         [GRLIB_PARAM_OptionValuesKey, [0,1,2]],
@@ -924,7 +924,7 @@ _Mission_Params = [
         ]]
     ]],
     [GRLIB_PARAM_EnableArsenal, createHashMapFromArray [
-        [GRLIB_PARAM_ValueKey, 1],
+        [GRLIB_PARAM_ValueKey, 2],
         [GRLIB_PARAM_NameKey, localize "STR_ARSENAL"],
         [GRLIB_PARAM_OptionLabelKey, [localize "STR_PARAMS_DISABLED", localize "STR_PARAMS_ENABLED", localize "STR_PARAMS_ARSENAL_FOB"]],
         [GRLIB_PARAM_OptionValuesKey, [0,1,2]],
@@ -937,7 +937,7 @@ _Mission_Params = [
         ]]
     ]],
     [GRLIB_PARAM_FilterArsenal, createHashMapFromArray [
-        [GRLIB_PARAM_ValueKey, 1],
+        [GRLIB_PARAM_ValueKey, 5],
         [GRLIB_PARAM_NameKey, localize "STR_LIMIT_ARSENAL"],
         [GRLIB_PARAM_OptionLabelKey, [
             localize "STR_PARAMS_DISABLED",
@@ -960,7 +960,7 @@ _Mission_Params = [
         ]]
     ]],
     [GRLIB_PARAM_ForcedLoadout, createHashMapFromArray [
-        [GRLIB_PARAM_ValueKey, 1],
+        [GRLIB_PARAM_ValueKey, 0],
         [GRLIB_PARAM_NameKey, localize "STR_FORCE_LOADOUT"],
         [GRLIB_PARAM_OptionLabelKey, [localize "STR_PARAMS_DISABLED", "Preset 1", "Preset 2"]],
         [GRLIB_PARAM_OptionValuesKey, [0,1,2]],
@@ -985,7 +985,7 @@ _Mission_Params = [
         ]]
     ]],
     [GRLIB_PARAM_Thermic, createHashMapFromArray [
-        [GRLIB_PARAM_ValueKey, 1],
+        [GRLIB_PARAM_ValueKey, 2],
         [GRLIB_PARAM_NameKey, localize "STR_THERMAL"],
         [GRLIB_PARAM_OptionLabelKey, [localize "STR_PARAMS_DISABLED", "Only at night", localize "STR_PARAMS_ENABLED"]],
         [GRLIB_PARAM_OptionValuesKey, [0,1,2]],
@@ -998,7 +998,7 @@ _Mission_Params = [
         ]]
     ]],
     [GRLIB_PARAM_MaxFobs, createHashMapFromArray [
-        [GRLIB_PARAM_ValueKey, 4],
+        [GRLIB_PARAM_ValueKey, 3],
         [GRLIB_PARAM_NameKey, localize "STR_PARAM_FOBS_COUNT"],
         [GRLIB_PARAM_OptionLabelKey, ["0","1","2","3","4","5","6","7","8","9","10"]],
         [GRLIB_PARAM_OptionValuesKey, [0,1,2,3,4,5,6,7,8,9,10]],
@@ -1117,7 +1117,7 @@ _Mission_Params = [
         ]]
     ]],
     [GRLIB_PARAM_FuelConso, createHashMapFromArray [
-        [GRLIB_PARAM_ValueKey, 1],
+        [GRLIB_PARAM_ValueKey, 2],
         [GRLIB_PARAM_NameKey, localize "STR_PARAMS_FUEL_CONSO"],
         [GRLIB_PARAM_OptionLabelKey, [localize "STR_PARAMS_DISABLED","Low","Normal","Medium","High"]],
         [GRLIB_PARAM_OptionValuesKey, [0,0.5,1,1.5,2]],
@@ -1144,7 +1144,7 @@ _Mission_Params = [
         ]]
     ]],
     [GRLIB_PARAM_VehicleDefense, createHashMapFromArray [
-        [GRLIB_PARAM_ValueKey, 1],
+        [GRLIB_PARAM_ValueKey, 0],
         [GRLIB_PARAM_NameKey, localize "STR_PARAMS_ENABLE_DEFENSE"],
         [GRLIB_PARAM_OptionLabelKey, [localize "STR_PARAMS_DISABLED", localize "STR_PARAMS_ENABLED"]],
         [GRLIB_PARAM_OptionValuesKey, [0,1]],
@@ -1196,7 +1196,7 @@ _Mission_Params = [
         ]]
     ]],
     [GRLIB_PARAM_ArtyMaxShot, createHashMapFromArray [
-        [GRLIB_PARAM_ValueKey, 15],
+        [GRLIB_PARAM_ValueKey, 0],
         [GRLIB_PARAM_NameKey, localize "STR_PARAMS_MAX_SHOT"],
         [GRLIB_PARAM_OptionLabelKey, [
             localize "STR_PARAMS_DISABLED","10 shots","15 shots","20 shots","25 shots","30 shots","40 shots"
@@ -1209,7 +1209,7 @@ _Mission_Params = [
         ]]
     ]],
     [GRLIB_PARAM_A3WCount, createHashMapFromArray [
-        [GRLIB_PARAM_ValueKey, 4],
+        [GRLIB_PARAM_ValueKey, 6],
         [GRLIB_PARAM_NameKey, localize "STR_PARAMS_A3W_COUNT"],
         [GRLIB_PARAM_OptionLabelKey, [localize "STR_PARAMS_DISABLED","1","2","3","4","5","6"]],
         [GRLIB_PARAM_OptionValuesKey, [0,1,2,3,4,5,6]],
@@ -1220,7 +1220,7 @@ _Mission_Params = [
         ]]
     ]],
     [GRLIB_PARAM_A3WDelay, createHashMapFromArray [
-        [GRLIB_PARAM_ValueKey, (30*60)],
+        [GRLIB_PARAM_ValueKey, (10*60)],
         [GRLIB_PARAM_NameKey, localize "STR_PARAMS_A3W_DELAY"],
         [GRLIB_PARAM_OptionLabelKey, [
             format [localize "STR_CLEANUP_PARAM1", 10],
@@ -1314,7 +1314,7 @@ _Mission_Params = [
         ]]
     ]],
     [GRLIB_PARAM_AutoSave, createHashMapFromArray [
-        [GRLIB_PARAM_ValueKey, (30*60)],
+        [GRLIB_PARAM_ValueKey, (15*60)],
         [GRLIB_PARAM_NameKey, localize "STR_AUTO_SAVE"],
         [GRLIB_PARAM_OptionLabelKey, [
             localize "STR_PARAMS_DISABLED",
@@ -1395,7 +1395,7 @@ _Mission_Params = [
         ]]
     ]],
     [GRLIB_PARAM_KickIdle, createHashMapFromArray [
-        [GRLIB_PARAM_ValueKey, (20*60)],
+        [GRLIB_PARAM_ValueKey, (120*60)],
         [GRLIB_PARAM_NameKey, localize "STR_KICK_IDLE"],
         [GRLIB_PARAM_OptionLabelKey, [
             localize "STR_PARAMS_DISABLED",

@@ -237,7 +237,8 @@ support_vehicles append [
 	[mobile_respawn,10,50,0,0],
 	[canister_fuel_typename,0,25,0,0],
 	[repairbox_typename,0,50,0,0],
-	[respawn_truck_typename,10,750,15,GRLIB_perm_log],
+	[respawn_truck_typename,10,300,15,GRLIB_perm_log],
+	[respawn_AMV_typename,10,750,20,GRLIB_perm_tank], //custom respawn AMV-Marshall(Medical)
 	[huron_typename,10,1550,35,GRLIB_perm_tank],
 	[medic_heal_typename,0,100,0,GRLIB_perm_log],
 	[Warehouse_typename,0,0,0,GRLIB_perm_inf],
@@ -278,6 +279,7 @@ if (isNil "respawn_vehicles_west") then { respawn_vehicles_west = [] };
 respawn_vehicles = [
 	mobile_respawn,
 	respawn_truck_typename,
+	respawn_AMV_typename,
 	huron_typename
 ] + respawn_vehicles_west;
 
@@ -313,11 +315,17 @@ boats_names = [FOB_boat_typename] + civilian_boats + opfor_boats + boats_west;
 // *** LRX - A3W Side Mission ***
 if (isNil "a3w_guard_squad") then {
 	a3w_guard_squad = [
-		"O_GEN_Commander_F",
-		"O_GEN_Soldier_F",
-		"O_GEN_Soldier_F",
-		"O_GEN_Soldier_F",
-		"O_GEN_Soldier_F"
+		"O_QRF_Soldier_SL_RF",
+		"O_QRF_Soldier_RF",
+		"O_QRF_Soldier_AR_RF",
+		"O_QRF_medic_RF",
+		"O_QRF_Soldier_RF"
+		
+		//"O_GEN_Commander_F",
+		//"O_GEN_Soldier_F",
+		//"O_GEN_Soldier_F",
+		//"O_GEN_Soldier_F",
+		//"O_GEN_Soldier_F"
 	];
 };
 
@@ -358,7 +366,7 @@ if (isNil "a3w_resistance_static") then {
 };
 
 if (isNil "a3w_vip_vehicle") then {
-	a3w_vip_vehicle = "C_Offroad_01_covered_F";
+	a3w_vip_vehicle = "O_Pickup_Comms_rf";    // old class name "C_Offroad_01_covered_F"
 };
 
 if (isNil "a3w_sd_item") then {

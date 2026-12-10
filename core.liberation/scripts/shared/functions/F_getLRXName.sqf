@@ -38,6 +38,11 @@ if (_class == FOB_boat_typename) then {
 if (_class == respawn_truck_typename) then {
 	_text = format ["%1 %2", localize "STR_RESPAWN", "(Truck)"];
 };
+/// custom respawn name
+if (_class == respawn_AMV_typename) then {
+	_text = format ["%1 %2", localize "STR_RESPAWN", "(AMV)"];
+};
+/// custom respawn name
 if (_class == mobile_respawn) then {
 	_text = format ["%1 %2", localize "STR_RESPAWN", "(Tent)"];
 };

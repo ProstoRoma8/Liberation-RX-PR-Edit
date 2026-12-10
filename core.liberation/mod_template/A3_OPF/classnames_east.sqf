@@ -37,116 +37,207 @@ opfor_patrol = "Land_Cargo_Patrol_V3_F";
 opfor_hq = "Land_Cargo_HQ_V3_F";
 
 militia_squad = [
-	"O_G_Soldier_SL_F",
-	"O_G_Soldier_A_F",
-	"O_G_Soldier_AR_F",
-	"O_G_Soldier_AR_F",
-	"O_G_medic_F",
-	"O_G_engineer_F",
-	"O_G_Soldier_exp_F",
-	"O_G_Soldier_GL_F",
-	"O_G_Soldier_M_F",
-	"O_G_Soldier_F",
-	"O_G_Soldier_LAT_F",
-	"O_G_Soldier_LAT_F",
-	"O_G_Soldier_lite_F",
-	"O_G_Sharpshooter_F",
-	"O_G_Soldier_TL_F",
-	"O_Soldier_AA_F",
-	"O_Soldier_AT_F"
+	"O_soldierU_F", 
+    "O_soldierU_CQ_F", 
+    "O_soldierU_LAT_F", 
+    "O_soldierU_AR_F", 
+    "O_Urban_Sharpshooter_F", 
+    "O_soldierU_medic_F", 
+    "O_engineer_U_F",
+	"O_soldierU_AT_F",
+	"O_soldierU_AA_F"
+
+	//"O_G_Soldier_SL_F",
+	//"O_G_Soldier_A_F",
+	//"O_G_Soldier_AR_F",
+	//"O_G_Soldier_AR_F",
+	//"O_G_medic_F",
+	//"O_G_engineer_F",
+	//"O_G_Soldier_exp_F",
+	//"O_G_Soldier_GL_F",
+	//"O_G_Soldier_M_F",
+	//"O_G_Soldier_F",
+	//"O_G_Soldier_LAT_F",
+	//"O_G_Soldier_LAT_F",
+	//"O_G_Soldier_lite_F",
+	//"O_G_Sharpshooter_F",
+	//"O_G_Soldier_TL_F",
+	//"O_Soldier_AA_F",
+	//"O_Soldier_AT_F"
 ];
 
 militia_loadout_overide = [
-    "O_Soldier_AA_F",
-    "O_Soldier_AT_F"
+    //"O_Soldier_AA_F",
+    //"O_Soldier_AT_F"
 ];
 
 militia_vehicles = [
-	"O_G_Offroad_01_armed_F",
-	"O_G_Offroad_01_armed_F",
-	"O_G_Offroad_01_AT_F",
-	"I_C_Offroad_02_LMG_F",
-	"O_LSV_02_armed_F",
-	"O_LSV_02_AT_F"
+	//"O_G_Offroad_01_armed_F",
+	//"O_G_Offroad_01_armed_F",
+	//"O_G_Offroad_01_AT_F",
+	//"I_C_Offroad_02_LMG_F",
+	//"O_LSV_02_armed_F",
+	//"O_LSV_02_AT_F"
+	"O_LSV_02_armed_F",                                                  // Qilin (armed)
+    "O_APC_Wheeled_02_hmg_lxWS",
+	"O_Pickup_rcws_rf",
+    "EF_O_Gyra_HMG_OPF"
 ];
 
 opfor_boats = [
-	"O_Boat_Armed_01_hmg_F"
+	"O_Boat_Armed_01_hmg_F",
+	"EF_O_CombatBoat_HMG_OPF"
 ];
 
 opfor_vehicles = [
-	"O_MRAP_02_hmg_F",
-	"O_MRAP_02_hmg_F",
+	"O_APC_Tracked_02_cannon_F",
+	"O_APC_Tracked_02_30mm_lxWS",
+	"EF_O_Gyra_Armed_OPF",
+	"O_APC_Wheeled_02_rcws_v2_F",
 	"O_MRAP_02_gmg_F",
-	"O_APC_Tracked_02_cannon_F",
-	"O_APC_Wheeled_02_rcws_v2_F",
-	"O_APC_Tracked_02_cannon_F",
-	"O_APC_Wheeled_02_rcws_v2_F",
-	"O_MBT_02_cannon_F",
-	"O_MBT_02_cannon_F",
-	"O_APC_Tracked_02_AA_F",
+	"O_MRAP_02_hmg_F",
+	"O_MBT_02_railgun_F",
+	"O_MBT_04_command_F",
 	"O_MBT_04_cannon_F",
-	"O_MBT_04_command_F"
+	"O_MBT_02_cannon_F",
+	"EF_O_Gyra_Antiair_OPF",
+	"O_APC_Tracked_02_AA_F"
+
+	//"O_MRAP_02_hmg_F",
+	//"O_MRAP_02_hmg_F",
+	//"O_MRAP_02_gmg_F",
+	//"O_APC_Tracked_02_cannon_F",
+	//"O_APC_Wheeled_02_rcws_v2_F",
+	//"O_APC_Tracked_02_cannon_F",
+	//"O_APC_Wheeled_02_rcws_v2_F",
+	//"O_MBT_02_cannon_F",
+	//"O_MBT_02_cannon_F",
+	//"O_APC_Tracked_02_AA_F",
+	//"O_MBT_04_cannon_F",
+	//"O_MBT_04_command_F"
 ];
 
 opfor_vehicles_low_intensity = [
-	"O_APC_Tracked_02_cannon_F",
-	"O_APC_Wheeled_02_rcws_v2_F",
-	"O_MRAP_02_hmg_F",
-	"O_MRAP_02_hmg_F",
-	"O_MRAP_02_gmg_F",
 	"O_LSV_02_armed_F",
-	"O_LSV_02_AT_F"
+	"O_LSV_02_AT_F",
+	"O_APC_Wheeled_02_hmg_lxWS",
+	"EF_O_Gyra_HMG_OPF",
+	"O_MRAP_02_hmg_F",
+	"O_APC_Tracked_02_cannon_F",
+	"O_APC_Tracked_02_30mm_lxWS"
+
+	//"O_APC_Tracked_02_cannon_F",
+	//"O_APC_Wheeled_02_rcws_v2_F",
+	//"O_MRAP_02_hmg_F",
+	//"O_MRAP_02_hmg_F",
+	//"O_MRAP_02_gmg_F",
+	//"O_LSV_02_armed_F",
+	//"O_LSV_02_AT_F"
 ];
 
 opfor_battlegroup_vehicles = [
 	"O_MRAP_02_hmg_F",
 	"O_MRAP_02_gmg_F",
-	"O_MRAP_02_hmg_F",
+	"EF_O_Gyra_Armed_OPF",
 	"O_APC_Tracked_02_cannon_F",
-	"O_APC_Wheeled_02_rcws_v2_F",
-	"O_MBT_02_cannon_F",
-	"O_MBT_02_cannon_F",
+	"O_APC_Tracked_02_30mm_lxWS",
+	"EF_O_Gyra_Antiair_OPF",
 	"O_APC_Tracked_02_AA_F",
-	"O_Heli_Attack_02_dynamicLoadout_F",
-	"O_T_VTOL_02_infantry_F",
+	"O_MBT_02_railgun_F",
+	"O_MBT_04_command_F",
 	"O_MBT_04_cannon_F",
-	"O_MBT_04_command_F"
+	"O_MBT_02_cannon_F",
+	"O_Heli_Light_02_dynamicLoadout_F",
+	"O_Heli_Attack_02_dynamicLoadout_F",
+	"Aegis_O_A_Heli_Attack_04_F",
+	"Aegis_O_A_Heli_EC_02_RF",
+	"O_APC_Wheeled_02_rcws_v2_F",
+	"O_Heli_Transport_04_covered_F"
+
+	//"O_MRAP_02_hmg_F",
+	//"O_MRAP_02_gmg_F",
+	//"O_MRAP_02_hmg_F",
+	//"O_APC_Tracked_02_cannon_F",
+	//"O_APC_Wheeled_02_rcws_v2_F",
+	//"O_MBT_02_cannon_F",
+	//"O_MBT_02_cannon_F",
+	//"O_APC_Tracked_02_AA_F",
+	//"O_Heli_Attack_02_dynamicLoadout_F",
+	//"O_T_VTOL_02_infantry_F",
+	//"O_MBT_04_cannon_F",
+	//"O_MBT_04_command_F"
 ];
 
 opfor_battlegroup_vehicles_low_intensity = [
-	"O_APC_Tracked_02_cannon_F",
+	"O_MRAP_02_hmg_F",
+	"EF_O_Gyra_Armed_OPF",
 	"O_APC_Wheeled_02_rcws_v2_F",
-	"O_MBT_02_cannon_F",
-	"O_MRAP_02_hmg_F",
-	"O_MRAP_02_hmg_F",
-	"O_MRAP_02_gmg_F",
-	"O_LSV_02_armed_F",
-	"O_LSV_02_AT_F"
+	"EF_O_Gyra_Antiair_OPF",
+	"O_Heli_Light_02_dynamicLoadout_F",
+	"O_Heli_Transport_04_covered_F",
+	"O_Heli_Transport_04_bench_F",
+	"O_APC_Tracked_02_cannon_F"
+
+	//"O_APC_Tracked_02_cannon_F",
+	//"O_APC_Wheeled_02_rcws_v2_F",
+	//"O_MBT_02_cannon_F",
+	//"O_MRAP_02_hmg_F",
+	//"O_MRAP_02_hmg_F",
+	//"O_MRAP_02_gmg_F",
+	//"O_LSV_02_armed_F",
+	//"O_LSV_02_AT_F"
 ];
 
 opfor_troup_transports_truck = [
-	opfor_transport_truck,
-	"O_Truck_03_covered_F",
-	"O_Truck_02_covered_F"
+	// all can hold at least 8 troops
+	"O_APC_Tracked_02_cannon_F",	
+	"O_APC_Wheeled_02_rcws_v2_F",
+	"O_APC_Tracked_02_30mm_lxWS",
+	"O_APC_Wheeled_02_hmg_lxWS",
+	"O_Pickup_rf",
+	"O_Truck_03_transport_F",
+	"O_Truck_03_covered_F"
+
+	//opfor_transport_truck,
+	//"O_Truck_03_covered_F",
+	//"O_Truck_02_covered_F"
 ];
 
 opfor_troup_transports_heli = [
-	opfor_transport_helo,
-	"O_Heli_Light_02_unarmed_F",
 	"O_Heli_Light_02_dynamicLoadout_F",
 	"O_Heli_Attack_02_dynamicLoadout_F",
+	"Aegis_O_A_Heli_Attack_04_F",
+	"Aegis_O_A_Heli_EC_02_RF",
 	"O_Heli_Transport_04_covered_F",
-	"O_T_VTOL_02_infantry_F"
+	"O_Heli_Transport_04_bench_F",
+	"O_VTOL_02_infantry_dynamicLoadout_F"
+
+	//opfor_transport_helo,
+	//"O_Heli_Light_02_unarmed_F",
+	//"O_Heli_Light_02_dynamicLoadout_F",
+	//"O_Heli_Attack_02_dynamicLoadout_F",
+	//"O_Heli_Transport_04_covered_F",
+	//"O_T_VTOL_02_infantry_F"
 ];
 
 opfor_air = [
-	"O_Heli_Light_02_dynamicLoadout_F",
-	"O_Heli_Attack_02_dynamicLoadout_black_F",
+	"O_Heli_Transport_04_covered_F",
+	"O_Heli_Transport_04_bench_F",
 	"O_Heli_Attack_02_dynamicLoadout_F",
-	"O_T_VTOL_02_vehicle_F",
-	"O_Plane_CAS_02_F",
-	"O_Plane_Fighter_02_F"
+	"O_Heli_Light_02_dynamicLoadout_F",
+	"Aegis_O_A_Heli_EC_02_RF",
+	"Aegis_O_A_Heli_Attack_04_F",
+	"O_A_Plane_Fighter_03_dynamicLoadout_F",
+	"O_Plane_Fighter_02_F",
+	"O_Plane_CAS_02_dynamicLoadout_F",
+	"O_VTOL_02_infantry_dynamicLoadout_F"
+
+	//"O_Heli_Light_02_dynamicLoadout_F",
+	//"O_Heli_Attack_02_dynamicLoadout_black_F",
+	//"O_Heli_Attack_02_dynamicLoadout_F",
+	//"O_T_VTOL_02_vehicle_F",
+	//"O_Plane_CAS_02_F",
+	//"O_Plane_Fighter_02_F"
 ];
 
 opfor_statics = [
@@ -160,6 +251,20 @@ opfor_statics = [
 ];
 
 opfor_recyclable = [
+
+	["O_Pickup_rf",0,round (20 / GRLIB_recycling_percentage),2],
+	["O_Pickup_rcws_rf",2,round (35 / GRLIB_recycling_percentage),2],
+	["EF_O_Gyra_HMG_OPF",3,round (35 / GRLIB_recycling_percentage),2],
+	["EF_O_CombatBoat_HMG_OPF",3,round (200 / GRLIB_recycling_percentage),2],
+	["EF_O_Gyra_Armed_OPF",3,round (450 / GRLIB_recycling_percentage),10],
+	["EF_O_Gyra_Antiair_OPF",3,round (450 / GRLIB_recycling_percentage),10],
+	["O_APC_Wheeled_02_hmg_lxWS",10,round (450 / GRLIB_recycling_percentage),10],
+	["O_APC_Tracked_02_30mm_lxWS",10,round (1200 / GRLIB_recycling_percentage),10],
+	["Aegis_O_A_Heli_Attack_04_F",10,round (1700 / GRLIB_recycling_percentage),20],
+	["Aegis_O_A_Heli_EC_02_RF",10,round (1600 / GRLIB_recycling_percentage),20],
+	["O_Heli_Transport_04_bench_F",10,round (1400 / GRLIB_recycling_percentage),20],
+	["O_MBT_02_railgun_F",15,round (1400 / GRLIB_recycling_percentage),15],
+
 	["O_HMG_01_high_F",0,round (20 / GRLIB_recycling_percentage),0],
 	["O_GMG_01_high_F",0,round (40 / GRLIB_recycling_percentage),0],
 	["O_static_AA_F",0,round (80 / GRLIB_recycling_percentage),0],
@@ -191,8 +296,8 @@ opfor_recyclable = [
 	["O_Plane_CAS_02_F",20,round (2000 / GRLIB_recycling_percentage),30],
 	["O_Plane_Fighter_02_F",20,round (2000 / GRLIB_recycling_percentage),30],
 	["O_Plane_Fighter_02_Stealth_F",20,round (2000 / GRLIB_recycling_percentage),30],
-	["O_T_VTOL_02_vehicle_F",20,round (2500 / GRLIB_recycling_percentage),20],
-	["O_T_VTOL_02_infantry_F",20,round (2500 / GRLIB_recycling_percentage),20]
+	["O_VTOL_02_vehicle_dynamicLoadout_F",20,round (2500 / GRLIB_recycling_percentage),20],
+	["O_VTOL_02_infantry_dynamicLoadout_F",20,round (2500 / GRLIB_recycling_percentage),20]
 ];
 
 // format : [CLASSNAME, [list of list of items]]

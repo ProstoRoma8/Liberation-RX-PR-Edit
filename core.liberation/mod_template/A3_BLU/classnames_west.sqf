@@ -1,5 +1,7 @@
 // *** FRIENDLIES ***
-GRLIB_west_modder = "pSiKO";
+GRLIB_west_modder = "pSiKO || Edited By ProstoRoma";
+
+// Added CDLC vehicles and other units
 
 // GRLIB_color_friendly = "ColorBLUFOR";
 // GRLIB_color_friendly_bright = "ColorBlue";
@@ -15,6 +17,7 @@ FOB_typename = "Land_Cargo_HQ_V1_F";
 FOB_box_typename = "B_Slingload_01_Cargo_F";
 FOB_truck_typename = "B_Truck_01_box_F";
 respawn_truck_typename = "B_Truck_01_medical_F";
+respawn_AMV_typename = "B_APC_Wheeled_01_medical_F";
 ammo_truck_typename = "B_Truck_01_ammo_F";
 fuel_truck_typename = "B_Truck_01_fuel_F";
 repair_truck_typename = "B_Truck_01_Repair_F";
@@ -55,72 +58,125 @@ units_loadout_overide = [
 ];
 
 light_vehicles = [
-	["B_Quadbike_01_F",1,5,1,0],
-	["B_Boat_Transport_01_F",1,5,1,0],
-	["C_Boat_Transport_02_F",2,25,2,GRLIB_perm_log],
-	["B_Boat_Armed_01_minigun_F",5,30,5,GRLIB_perm_log],
-	["B_SDV_01_F",5,30,5,GRLIB_perm_log],
-	["C_Scooter_Transport_01_F",1,5,1,0],
-	["SUV_01_base_black_F",1,10,1,0],
-	["B_G_Offroad_01_F",1,10,5,0],
-	["B_G_Offroad_01_armed_F",1,50,5,GRLIB_perm_inf],
-	["C_SUV_01_F",1,10,3,GRLIB_perm_inf],
-	["C_Van_01_transport_F",1,15,7,0],
-	["B_MRAP_01_F",2,25,12,0],
-	["B_MRAP_01_hmg_F",5,100,12,GRLIB_perm_inf],
-	["B_MRAP_01_gmg_F",5,125,12,GRLIB_perm_log],
+	// custom units
+	["B_Quadbike_01_F"				,1	,10		,5		,0],
+	["B_SDV_01_F"					,1	,30		,5		,GRLIB_perm_inf],
+    ["B_Boat_Transport_01_F"		,1	,50		,10		,GRLIB_perm_inf],
+    ["B_Boat_Armed_01_minigun_F"	,2	,100	,10		,GRLIB_perm_log], 
+    ["EF_B_CombatBoat_Unarmed_NATO"	,3	,100	,15		,GRLIB_perm_log],
+    ["EF_B_CombatBoat_AT_NATO"		,3	,200	,15		,GRLIB_perm_log], 
+    ["B_LSV_01_unarmed_F"			,1	,40		,10		,0],
+    ["B_Pickup_rf"					,1	,40		,10		,0], 
+    ["B_Pickup_mmg_rf"				,2	,100	,10		,GRLIB_perm_inf],
+    ["Aegis_B_Pickup_AT_RF"			,2	,300	,10		,GRLIB_perm_log], 
+    ["B_Pickup_aat_rf"				,2	,300	,10		,GRLIB_perm_log], 
+    ["B_MRAP_01_F"					,1	,100	,20		,GRLIB_perm_inf],
+    ["B_MRAP_01_hmg_F"				,2	,200	,20		,GRLIB_perm_log], 
+    ["B_MRAP_01_gmg_F"				,2	,200	,20		,GRLIB_perm_log],  
+    ["EF_B_MRAP_01_AT_NATO"			,3	,400	,20		,GRLIB_perm_tank], 
+    ["EF_B_MRAP_01_FSV_NATO"		,3	,300	,20		,GRLIB_perm_tank],
+    ["B_Truck_01_flatbed_F"			,1	,50		,15		,0], 
+    ["B_Truck_01_transport_F"		,1	,50		,15		,0], 
+    ["B_Truck_01_covered_F"			,1	,50		,15		,0], 
+    ["B_UGV_01_rcws_F"				,2	,100	,5		,0] 
+
+	// original units
+	//["B_Quadbike_01_F",1,5,1,0],
+	//["B_Boat_Transport_01_F",1,5,1,0],
+	//["C_Boat_Transport_02_F",2,25,2,GRLIB_perm_log],
+	//["B_Boat_Armed_01_minigun_F",5,30,5,GRLIB_perm_log],
+	//["B_SDV_01_F",5,30,5,GRLIB_perm_log],
+	//["C_Scooter_Transport_01_F",1,5,1,0],
+	//["SUV_01_base_black_F",1,10,1,0],
+	//["B_G_Offroad_01_F",1,10,5,0],
+	//["B_G_Offroad_01_armed_F",1,50,5,GRLIB_perm_inf],
+	//["C_SUV_01_F",1,10,3,GRLIB_perm_inf],
+	//["C_Van_01_transport_F",1,15,7,0],
+	//["B_MRAP_01_F",2,25,12,0],
+	//["B_MRAP_01_hmg_F",5,100,12,GRLIB_perm_inf],
+	//["B_MRAP_01_gmg_F",5,125,12,GRLIB_perm_log],
 	//["I_MRAP_03_F",2,25,2,0],
 	//["I_MRAP_03_hmg_F",5,100,2,GRLIB_perm_inf],
 	//["I_MRAP_03_gmg_F",5,125,2,GRLIB_perm_log],
 	//["I_LT_01_cannon_F",2,200,2,GRLIB_perm_log],
-	["B_Truck_01_transport_F",5,30,15,GRLIB_perm_log],
-	["B_Truck_01_covered_F",5,30,15,GRLIB_perm_tank],
-	["B_Truck_01_flatbed_F",5,30,15,GRLIB_perm_tank],
-	["I_Truck_02_transport_F",5,30,15,GRLIB_perm_log],
-	["I_Truck_02_covered_F",5,30,15,GRLIB_perm_tank],
-	["B_LSV_01_unarmed_F",2,25,10,GRLIB_perm_inf],
-	["B_LSV_01_armed_F",5,100,10,GRLIB_perm_log],
-	["B_UGV_01_F",5,50,5,GRLIB_perm_inf],
-	["B_UGV_01_rcws_F",5,250,5,GRLIB_perm_tank]
+	//["B_Truck_01_transport_F",5,30,15,GRLIB_perm_log],
+	//["B_Truck_01_covered_F",5,30,15,GRLIB_perm_tank],
+	//["B_Truck_01_flatbed_F",5,30,15,GRLIB_perm_tank],
+	//["I_Truck_02_transport_F",5,30,15,GRLIB_perm_log],
+	//["I_Truck_02_covered_F",5,30,15,GRLIB_perm_tank],
+	//["B_LSV_01_unarmed_F",2,25,10,GRLIB_perm_inf],
+	//["B_LSV_01_armed_F",5,100,10,GRLIB_perm_log],
+	//["B_UGV_01_F",5,50,5,GRLIB_perm_inf],
+	//["B_UGV_01_rcws_F",5,250,5,GRLIB_perm_tank]
 ];
 
 heavy_vehicles = [
-	["B_APC_Tracked_01_rcws_F",10,500,20,GRLIB_perm_log],
-	["B_APC_Wheeled_01_cannon_F",10,500,20,GRLIB_perm_log],
-	["B_APC_Tracked_01_AA_F",10,500,20,GRLIB_perm_tank],
-	["B_APC_Wheeled_03_cannon_F",10,500,20,GRLIB_perm_tank],
-	["B_MBT_01_cannon_F",15,1000,35,GRLIB_perm_tank],
-	["B_MBT_01_TUSK_F",15,1500,35,GRLIB_perm_air],
-	["B_AFV_Wheeled_01_cannon_F",15,3000,35,GRLIB_perm_max],
-	["B_AFV_Wheeled_01_up_cannon_F",15,3500,35,GRLIB_perm_max],
-	["B_MBT_01_arty_F",15,3500,30,GRLIB_perm_max],
-	["B_MBT_01_mlrs_F",20,5000,30,GRLIB_perm_max]
+	//Custom Units
+	["B_APC_Tracked_01_rcws_F"			,10  ,400 	 ,20   ,GRLIB_perm_log],
+    ["B_APC_Wheeled_01_cannon_F"		,10  ,400 	 ,20   ,GRLIB_perm_log],
+    ["B_APC_Wheeled_01_atgm_lxWS_v2"	,10  ,500 	 ,20   ,GRLIB_perm_tank],
+    ["B_APC_Tracked_01_AA_F"			,10  ,450 	 ,20   ,GRLIB_perm_log],
+    ["B_MBT_01_TUSK_F"					,15  ,2000	 ,225  ,GRLIB_perm_air],
+    ["B_AFV_Wheeled_01_up_cannon_F"		,15  ,1500	 ,250  ,GRLIB_perm_air], 
+    ["B_APC_Wheeled_01_mortar_lxWS"		,15  ,800 	 ,125  ,GRLIB_perm_air],
+    ["B_MBT_01_arty_F"					,20  ,3500	 ,300  ,GRLIB_perm_max], 
+    ["B_MBT_01_mlrs_F"					,20  ,5000	 ,400  ,GRLIB_perm_max]
+
+	// Original Units
+	//["B_APC_Tracked_01_rcws_F"		,10,500,20,GRLIB_perm_log],
+	//["B_APC_Wheeled_01_cannon_F"		,10,500,20,GRLIB_perm_log],
+	//["B_APC_Tracked_01_AA_F"			,10,500,20,GRLIB_perm_tank],
+	//["B_APC_Wheeled_03_cannon_F"		,10,500,20,GRLIB_perm_tank],
+	//["B_MBT_01_cannon_F"				,15,1000,35,GRLIB_perm_tank],
+	//["B_MBT_01_TUSK_F"				,15,1500,35,GRLIB_perm_air],
+	//["B_AFV_Wheeled_01_cannon_F"		,15,3000,35,GRLIB_perm_max],
+	//["B_AFV_Wheeled_01_up_cannon_F"	,15,3500,35,GRLIB_perm_max],
+	//["B_MBT_01_arty_F"				,15,3500,30,GRLIB_perm_max],
+	//["B_MBT_01_mlrs_F"				,20,5000,30,GRLIB_perm_max]
 ];
 
 air_vehicles = [
-	["B_UAV_01_F",0,10,0,GRLIB_perm_log],
-	["B_UAV_06_F",0,30,0,GRLIB_perm_tank],
-	["B_UAV_02_dynamicLoadout_F",5,1000,5,GRLIB_perm_air],
-	["B_T_UAV_03_dynamicLoadout_F",5,1500,10,GRLIB_perm_max],
-	["B_UAV_05_F",5,2000,15,GRLIB_perm_max],
-	["C_Plane_Civil_01_F",1,50,5,GRLIB_perm_air],
-	["B_Heli_Light_01_F",1,50,15,GRLIB_perm_log],
-	["B_Heli_Light_01_dynamicLoadout_F",1,150,15,GRLIB_perm_tank],
-	["I_Heli_light_03_unarmed_F",1,50,5,GRLIB_perm_tank],
-	["I_Heli_light_03_dynamicLoadout_F",10,500,20,GRLIB_perm_air],
+	// Custom
+	// [CLASSNAME, MANPOWER, AMMO, FUEL, RANK, DESC]
+	["B_Heli_Light_01_F"				,1	,50		,15	,GRLIB_perm_log], 
+    ["B_Heli_Light_01_dynamicLoadout_F"	,2	,150	,15	,GRLIB_perm_tank],
+    ["B_Heli_EC_03_RF"					,5	,2000	,20	,GRLIB_perm_tank],
+    ["EF_B_AH99J_NATO"					,5	,3000	,40	,GRLIB_perm_tank],
+    ["Aegis_B_Heli_Attack_03_F"			,5	,2800	,40	,GRLIB_perm_tank],
+    ["B_Heli_Transport_01_F"			,5	,700	,30	,GRLIB_perm_log],
+    ["B_Heli_Transport_03_F"			,5	,1000	,30	,GRLIB_perm_log],
+    ["B_Plane_CAS_01_dynamicLoadout_F"	,20	,3000	,50	,GRLIB_perm_max],
+    ["B_Plane_Fighter_01_Stealth_F"		,20	,2000	,50	,GRLIB_perm_max],
+    ["B_T_VTOL_01_armed_F"				,20	,2500	,40	,GRLIB_perm_max],  
+    ["B_T_VTOL_01_infantry_F"			,20	,1300	,40	,GRLIB_perm_air],  
+    ["B_T_VTOL_01_vehicle_F"			,20	,1300	,40	,GRLIB_perm_air], 
+    ["EF_QAV80_MJTF_Des"				,10	,600	,20	,GRLIB_perm_max],
+    ["B_UAV_05_F"						,10	,500	,15	,GRLIB_perm_max]
+
+	// Original
+	//["B_UAV_01_F",0,10,0,GRLIB_perm_log],
+	//["B_UAV_06_F",0,30,0,GRLIB_perm_tank],
+	//["B_UAV_02_dynamicLoadout_F",5,1000,5,GRLIB_perm_air],
+	//["B_T_UAV_03_dynamicLoadout_F",5,1500,10,GRLIB_perm_max],
+	//["B_UAV_05_F",5,2000,15,GRLIB_perm_max],
+	//["C_Plane_Civil_01_F",1,50,5,GRLIB_perm_air],
+	//["B_Heli_Light_01_F",1,50,15,GRLIB_perm_log],
+	//["B_Heli_Light_01_dynamicLoadout_F",1,150,15,GRLIB_perm_tank],
+	//["I_Heli_light_03_unarmed_F",1,50,5,GRLIB_perm_tank],
+	//["I_Heli_light_03_dynamicLoadout_F",10,500,20,GRLIB_perm_air],
 	//["I_Plane_Fighter_03_dynamicLoadout_F", 10,3500,20,GRLIB_perm_max],
-	["B_Heli_Transport_03_F",10,1700,35,GRLIB_perm_air],
-	["B_Heli_Transport_01_F",10,1000,35,GRLIB_perm_tank],
-	["B_Heli_Transport_01_pylons_F",1,1500,5,GRLIB_perm_air],
-	["B_Heli_Transport_01_unarmed_F",1,500,5,GRLIB_perm_air],
-	["B_T_VTOL_01_infantry_F",10,1300,40,GRLIB_perm_air],
-	["B_T_VTOL_01_vehicle_F",10,1400,40,GRLIB_perm_air],
-	["B_T_VTOL_01_armed_F",20,2500,40,GRLIB_perm_max],
-	["B_Heli_Attack_01_dynamicLoadout_F",10,2250,30,GRLIB_perm_air],
-	["B_Heli_Attack_01_pylons_dynamicLoadout_F",10,2550,30,GRLIB_perm_air],
-	["B_Plane_CAS_01_dynamicLoadout_F",20,3000,50,GRLIB_perm_max],
-	["B_Plane_Fighter_01_F",20,4500,50,GRLIB_perm_max],
-	["B_Plane_Fighter_01_Stealth_F",20,2000,50,GRLIB_perm_max]
+	//["B_Heli_Transport_03_F",10,1700,35,GRLIB_perm_air],
+	//["B_Heli_Transport_01_F",10,1000,35,GRLIB_perm_tank],
+	//["B_Heli_Transport_01_pylons_F",1,1500,5,GRLIB_perm_air],
+	//["B_Heli_Transport_01_unarmed_F",1,500,5,GRLIB_perm_air],
+	//["B_T_VTOL_01_infantry_F",10,1300,40,GRLIB_perm_air],
+	//["B_T_VTOL_01_vehicle_F",10,1400,40,GRLIB_perm_air],
+	//["B_T_VTOL_01_armed_F",20,2500,40,GRLIB_perm_max],
+	//["B_Heli_Attack_01_dynamicLoadout_F",10,2250,30,GRLIB_perm_air],
+	//["B_Heli_Attack_01_pylons_dynamicLoadout_F",10,2550,30,GRLIB_perm_air],
+	//["B_Plane_CAS_01_dynamicLoadout_F",20,3000,50,GRLIB_perm_max],
+	//["B_Plane_Fighter_01_F",20,4500,50,GRLIB_perm_max],
+	//["B_Plane_Fighter_01_Stealth_F",20,2000,50,GRLIB_perm_max]
 ];
 
 blufor_air = [
@@ -171,13 +227,14 @@ buildings_west = [
 
 // Vehicle preset inventory
 vehicle_preset_inventory_west = [
-	["LandVehicle", [PAR_AidKit]],
+	[box_uavs_typename, ["DRNP_AR2P","DRNP_AR2P","DRNP_AR2P","DRNP_AR2P","DRNP_AR2P","DRNP_AR2P","DRNP_AR2P","DRNP_AR2P"]],
+	["LandVehicle", []],
 	["Air", []],
 	["Ship_F", []],
-	["B_Quadbike_01_F", ["HandGrenade",PAR_AidKit,PAR_AidKit]],
-	["Offroad_01_repair_base_F", ["ToolKit",PAR_AidKit]],
+	["B_Quadbike_01_F", []],
+	["Offroad_01_repair_base_F", []],
 	//["C_Van_01_transport_F", ["B_BergenC_Base","V_CarrierRigKBT_01_Olive_F","arifle_AKM_F","30Rnd_762x39_Mag_F","30Rnd_762x39_Mag_F"]],
-	[medic_truck_typename, [PAR_Medikit,PAR_AidKit,PAR_AidKit,PAR_AidKit,PAR_AidKit]]
+	[medic_truck_typename, []]
 ];
 
 // Boats

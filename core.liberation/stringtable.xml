@@ -5,10 +5,10 @@
 			<Original>-= Liberation RX =-</Original>
 		</Key>
 		<Key ID="STR_MISSION_AUTHOR">
-			<Original>[AKH] pSiKO</Original>
+			<Original>[AKH] pSiKO edited by ProstoRoma</Original>
 		</Key>
 		<Key ID="STR_MISSION_VERSION">
-			<Original>v2.9</Original>
+			<Original>v2.9.1</Original>
 		</Key>
 		<Key ID="STR_MISSION_MOTD">
 			<Original>It should not be too easy...</Original>
@@ -20,7 +20,7 @@
 			<Czech>Nemělo by to být příliš snadné...</Czech>
 		</Key>
 		<Key ID="STR_MISSION_DESCRIPTION">
-			<Original>With the power of Freedom and Democracy you shall liberate this country from the OPFOR oppression.</Original>
+			<Original>With the power of Freedom and Democracy you shall liberate this country from the OPFOR oppression.     MODS: ACE, ACM, Aegis, JCA</Original>
 			<French>Avec le pouvoir de la Liberté et de la Démocratie votre mission est de libérer ce pays de l'oppression de l'OPFOR.</French>
 			<German>Befreie das Land von der OPFOR-Unterdrückung mit der Kraft von Freiheit und Demokratie</German>
 			<Spanish>Con el poder de la Libertad y la Democracia, debes liberar al país de la opresión del OPFOR</Spanish>

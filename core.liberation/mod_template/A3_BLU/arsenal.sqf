@@ -9,14 +9,14 @@ whitelisted_from_arsenal = [
 	//"Binocular",
 	//"Rangefinder",
 	//"ItemCompass",
-	//"ItemGPS",
+	"ItemGPS",
 	//"ItemMap",
 	//"ItemRadio",
 	//"ItemWatch",
 	//"HandGrenade",
 	//"MiniGrenade",
-	//"B_IR_Grenade",
-	//"Laserbatteries",
+	"B_IR_Grenade",
+	"Laserbatteries",
 	//"APERSMine_Range_Mag",
 	//"APERSTripMine_Wire_Mag",
 	//"APERSBoundingMine_Range_Mag",
@@ -25,6 +25,34 @@ whitelisted_from_arsenal = [
 	//"DemoCharge_Remote_Mag",
 	//"SLAMDirectionalMine_Wire_Mag",
 	//"ClaymoreDirectionalMine_Remote_Mag"
+
+    "GX_DEPLOYABLE_MAGAZINE_UAV_01",
+    "GX_DEPLOYABLE_MAGAZINE_RQ11B_UAV",
+    "GX_DEPLOYABLE_MAGAZINE_STATIC_DESIGNATOR_WOODLAND",
+    "GX_DEPLOYABLE_MAGAZINE_HONEYBADGER_UGV_AT_GREEN",
+    "GX_UAVBattery",
+
+    "krzycac_computer_artilleryComputer",
+
+    "tsp_sling",
+    "tsp_sling_3point",
+    "tsp_sling_1point",
+
+    "JCA_smg_MP7_black_F",
+    "JCA_smg_MP7_AFG_black_F",
+    "JCA_smg_MP7_VFG_black_F",
+    "JCA_40Rnd_460x30_MP7_Mag","JCA_40Rnd_460x30_MP7_Subsonic_Mag","JCA_40Rnd_460x30_MP7_FMJ_Mag",
+
+    "arifle_MSBS65_black_F",
+    "arifle_MSBS65_GL_black_F",
+    "arifle_MSBS65_Mark_black_F",
+    "arifle_MSBS65_UBS_black_F",
+    "30Rnd_65x39_caseless_msbs_mag","30Rnd_65x39_caseless_msbs_mag_Tracer",
+
+    "arifle_G36C_F",
+    "arifle_G36_F",
+    "arifle_G36_GL_F",
+
 //main gun
 "sgun_aa40_tan_lxWS",
 "sgun_aa40_lxWS",
@@ -113,12 +141,15 @@ whitelisted_from_arsenal = [
 "JCA_launch_M72_olive_expended_F",
 "launch_MRAWS_black_F",
 "launch_MRAWS_green_F",
+"launch_MRAWS_coyote_F",
 "JCA_launch_Mk153_PWS_olive_F",
 "ACE_launch_NLAW_used_F",
 "launch_NLAW_F",
 "ace_spike_launcher",
 "launch_B_Titan_F",
+"launch_Titan_blk_F",
 "launch_B_Titan_short_F",
+"launch_Titan_short_blk_F",
 
 // weapon ammo
 "JCA_5Rnd_338LM_AWM_Tracer_Red_Mag",
@@ -163,7 +194,7 @@ whitelisted_from_arsenal = [
 "JCA_30Rnd_556x45_Green_sand_EMAG","8Rnd_12Gauge_Pellets","JCA_5Rnd_338LM_AWM_Mag","JCA_5Rnd_338LM_AWM_Tracer_Green_Mag","JCA_20Rnd_762x51_Tracer_Green_Sand_SMAG",
 "200Rnd_65x39_cased_Box_Tracer_Red","JCA_25Rnd_45ACP_UMP_Red_Mag","6Rnd_12Gauge_Slug","3Rnd_HEDP_Grenade_shell","8Rnd_12Gauge_AA40_Slug_Tan_lxWS","30Rnd_556x45_Stanag_red",
 "3Rnd_SmokeOrange_Grenade_shell","30Rnd_556x45_AP_Stanag_green_Tan_RF","JCA_20Rnd_762x51_Green_PMAG","JCA_25Rnd_45ACP_UMP_Green_Sand_Mag","20Rnd_12Gauge_AA40_Smoke_lxWS",
-"130Rnd_338_Mag","ACE_HuntIR_M203","JCA_30Rnd_300BLK_EMAG","murshun_cigs_lighter","DRNP_AR2_battery","murshun_cigs_cigpack","10Rnd_556x45_AP_Stanag_green_RF",
+"130Rnd_338_Mag","ACE_HuntIR_M203","JCA_30Rnd_300BLK_EMAG","murshun_cigs_lighter","murshun_cigs_cigpack","10Rnd_556x45_AP_Stanag_green_RF",
 "10Rnd_556x45_AP_Stanag_green_khk_RF","10Rnd_556x45_AP_Stanag_red_RF","10Rnd_556x45_AP_Stanag_red_khk_RF","20Rnd_556x45_AP_Stanag_green_RF","20Rnd_556x45_AP_Stanag_green_khk_RF",
 "JCA_30Rnd_556x45_Red_EMAG","ACE_2Rnd_12Gauge_Pellets_No4_Bird","ACE_6Rnd_12Gauge_Pellets_No4_Bird",
 
@@ -608,9 +639,6 @@ whitelisted_from_arsenal = [
 "ACE_Tripod",
 "ACE_WaterBottle",
 "ACE_wirecutter",
-"DRNP_AL6P",
-"DRNP_AR2P",
-"DRNP_RD",
 
 "JCA_H_HelmetHBK_black_F",
 "JCA_H_HelmetHBK_chops_black_F",
@@ -1022,13 +1050,21 @@ whitelisted_from_arsenal = [
     "ACRE_VHF30108SPIKE",
 
 // TFAR items
-    // aaf radio "TFAR_anprc148jem",
-    "TFAR_anprc152", //bluefor radio
-    // aaf radio "TFAR_anprc154",
-    // opfor radio "TFAR_fadak",
-    // opfor radio"TFAR_rf7800str",
-    "TFAR_pnr1000a", //bluefor radio
+
+    // bluefor
+    "TFAR_anprc152",
+    "TFAR_pnr1000a",
+
+    // indep
+    //"TFAR_anprc148jem",
+    //"TFAR_anprc154",   
+
+    // opfor
+    //"TFAR_fadak",   
+    //"TFAR_rf7800str",
+
     "TFAR_microdagr",
+   
 
 //greenmag
 "greenmag_item_speedloader",

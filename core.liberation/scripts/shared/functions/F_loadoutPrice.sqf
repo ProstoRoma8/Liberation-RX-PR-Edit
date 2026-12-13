@@ -4,7 +4,12 @@ if (GRLIB_free_loadout) exitWith {0};
 
 // item name MUST be lowercase
 private _fixed_price = LOADOUT_fixed_price + [
-	["drnp_ar2p", 10]
+	["gx_deployable_magazine_uav_01", 10],
+	["gx_deployable_magazine_rq11b_uav", 30],
+	["gx_deployable_magazine_static_designator_woodland", 20],
+	["gx_deployable_magazine_honeybadger_ugv_at_green", 50],
+	["gx_uavbattery", 5],
+	["krzycac_computer_artillerycomputer", 100]
 	//["launch_o_vorona_brown_f" , 200]
 ];
 

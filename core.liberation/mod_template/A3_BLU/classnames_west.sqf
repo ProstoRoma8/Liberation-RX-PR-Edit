@@ -78,7 +78,8 @@ light_vehicles = [
     ["B_Truck_01_flatbed_F"			,1	,50		,15		,0], 
     ["B_Truck_01_transport_F"		,1	,50		,15		,0], 
     ["B_Truck_01_covered_F"			,1	,50		,15		,0], 
-    ["B_UGV_01_rcws_F"				,2	,100	,5		,0] 
+    ["B_UGV_01_rcws_F"				,2	,100	,5		,0],
+	["GX_B_THEMIS_UGV_CARGO"		,2	,50		,5		,0]
 
 	// original units
 	//["B_Quadbike_01_F",1,5,1,0],
@@ -225,9 +226,34 @@ buildings_west = [
 	["Land_Cargo_Patrol_V1_F",0,0,0,GRLIB_perm_log]
 ];
 
+uavs_west = 
+[
+	"GX_DEPLOYABLE_MAGAZINE_UAV_01",
+	"GX_DEPLOYABLE_MAGAZINE_RQ11B_UAV",
+	"GX_DEPLOYABLE_MAGAZINE_STATIC_DESIGNATOR_WOODLAND",
+	"GX_DEPLOYABLE_MAGAZINE_HONEYBADGER_UGV_AT_GREEN",
+	"GX_B_THEMIS_UGV_CARGO",
+	"EF_QAV80_MJTF_Des",
+	"B_UAV_05_F"
+];
+
+
 // Vehicle preset inventory
 vehicle_preset_inventory_west = [
-	[box_uavs_typename, ["DRNP_AR2P","DRNP_AR2P","DRNP_AR2P","DRNP_AR2P","DRNP_AR2P","DRNP_AR2P","DRNP_AR2P","DRNP_AR2P"]],
+	[box_uavs_typename, 
+		[
+		"GX_DEPLOYABLE_MAGAZINE_UAV_01", 
+		"GX_DEPLOYABLE_MAGAZINE_UAV_01",
+		"GX_DEPLOYABLE_MAGAZINE_UAV_01", 
+		"GX_DEPLOYABLE_MAGAZINE_UAV_01", 
+		"GX_DEPLOYABLE_MAGAZINE_UAV_01", 
+		"GX_DEPLOYABLE_MAGAZINE_UAV_01",
+		"GX_UAVBattery",
+		"GX_UAVBattery",
+		"GX_UAVBattery",
+		"GX_UAVBattery"
+		]
+	],
 	["LandVehicle", []],
 	["Air", []],
 	["Ship_F", []],

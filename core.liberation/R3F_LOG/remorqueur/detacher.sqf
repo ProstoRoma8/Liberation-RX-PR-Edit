@@ -14,6 +14,7 @@ if (R3F_LOG_mutex_local_verrou) then {
 	hintC STR_R3F_LOG_mutex_action_en_cours;
 } else {
 	R3F_LOG_mutex_local_verrou = true;
+	GRLIB_vehicle_lock = true;
 
 	private ["_remorqueur", "_objet"];
 
@@ -43,21 +44,19 @@ if (R3F_LOG_mutex_local_verrou) then {
 
 		// Unlock Vehicles
 		if (_objet isKindOf "AllVehicles") then {
-			_objet lockCargo false;
-			_objet lockDriver false;
-			for "_i" from 0 to (_objet emptyPositions ["Cargo", true]) do { _objet lockCargo [_i, false] };
-			{ _objet lockTurret [_x, false] } forEach (allTurrets [_objet, true]);
-			[_objet] spawn F_vehicleUnflip;	
+			[_objet] call F_vehicleGetOwnership;
+			[_objet, "unlock"] call F_vehicleLock;
+			[_objet] spawn F_vehicleUnflip;
 		};
-		
+
 		if (alive player) then {
 			systemChat STR_R3F_LOG_action_detacher_fait;
 		};
-	}
-	else
-	{
+	} else{
 		hintC STR_R3F_LOG_action_detacher_impossible_pour_ce_vehicule;
 	};
 
+	sleep 1;
 	R3F_LOG_mutex_local_verrou = false;
+	GRLIB_vehicle_lock = false;
 };

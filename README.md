@@ -15,7 +15,7 @@ Modpack[Google Drive](https://drive.google.com/drive/folders/1K0l_baNroT2lx7IWuz
 
 ## ARMA-3 Liberation RX - Extended Version
 
-![alt text](https://raw.githubusercontent.com/tbox1911/Liberation-RX/master/liberation.png "Liberation RX")
+![alt text](https://raw.githubusercontent.com/tbox1911/Liberation-RX/master/liberation.jpg "Liberation RX")
 
 ## Discord
 For any questions about settings, game mechanism and suggestion,

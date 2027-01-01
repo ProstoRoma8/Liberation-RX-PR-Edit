@@ -12,7 +12,7 @@ if (_unit == player) then {
 	// Grave + Save Stuff
 	private _pos = getPosATL _unit;
 	private _dir = getDir _unit;
-	if (PAR_grave == 1 && isNull objectParent player &&	!GRLIB_player_near_lhd && (_pos select 2) <= 10 && !(surfaceIsWater _pos)) then {
+	if (PAR_grave == 1 && isNull objectParent player &&	!GRLIB_player_near_lhd && !GRLIB_player_near_fob && (_pos select 2) <= 10 && !(surfaceIsWater _pos)) then {
 
 		// Clean body
 		removeAllWeapons _unit;
@@ -50,9 +50,6 @@ if (_unit == player) then {
 		_unit setVariable ["GRLIB_TFAR_SW_config", (call TFAR_fnc_activeSwRadio) call TFAR_fnc_getSwSettings];
 		_unit setVariable ["GRLIB_TFAR_LR_config", (call TFAR_fnc_activeLrRadio) call TFAR_fnc_getLrSettings];
 	};
-
-	// Marker
-	if (PAR_grave == 0) then { "PAR_grave_box_marker" setMarkerPosLocal _pos };
 
 	// Respawn Penalty
 	if ([_unit] call F_getScore > (GRLIB_perm_log + 50)) then { [_unit, -10] remoteExec ["F_addScore", 2] };

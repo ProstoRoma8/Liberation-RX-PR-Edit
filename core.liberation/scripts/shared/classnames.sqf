@@ -320,12 +320,6 @@ if (isNil "a3w_guard_squad") then {
 		"O_QRF_Soldier_AR_RF",
 		"O_QRF_medic_RF",
 		"O_QRF_Soldier_RF"
-		
-		//"O_GEN_Commander_F",
-		//"O_GEN_Soldier_F",
-		//"O_GEN_Soldier_F",
-		//"O_GEN_Soldier_F",
-		//"O_GEN_Soldier_F"
 	];
 };
 

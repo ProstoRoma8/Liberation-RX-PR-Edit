@@ -46,38 +46,12 @@ militia_squad = [
     "O_engineer_U_F",
 	"O_soldierU_AT_F",
 	"O_soldierU_AA_F"
-
-	//"O_G_Soldier_SL_F",
-	//"O_G_Soldier_A_F",
-	//"O_G_Soldier_AR_F",
-	//"O_G_Soldier_AR_F",
-	//"O_G_medic_F",
-	//"O_G_engineer_F",
-	//"O_G_Soldier_exp_F",
-	//"O_G_Soldier_GL_F",
-	//"O_G_Soldier_M_F",
-	//"O_G_Soldier_F",
-	//"O_G_Soldier_LAT_F",
-	//"O_G_Soldier_LAT_F",
-	//"O_G_Soldier_lite_F",
-	//"O_G_Sharpshooter_F",
-	//"O_G_Soldier_TL_F",
-	//"O_Soldier_AA_F",
-	//"O_Soldier_AT_F"
 ];
 
 militia_loadout_overide = [
-    //"O_Soldier_AA_F",
-    //"O_Soldier_AT_F"
 ];
 
 militia_vehicles = [
-	//"O_G_Offroad_01_armed_F",
-	//"O_G_Offroad_01_armed_F",
-	//"O_G_Offroad_01_AT_F",
-	//"I_C_Offroad_02_LMG_F",
-	//"O_LSV_02_armed_F",
-	//"O_LSV_02_AT_F"
 	"O_LSV_02_armed_F",                                                  // Qilin (armed)
     "O_APC_Wheeled_02_hmg_lxWS",
 	"O_Pickup_rcws_rf",
@@ -102,19 +76,6 @@ opfor_vehicles = [
 	"O_MBT_02_cannon_F",
 	"EF_O_Gyra_Antiair_OPF",
 	"O_APC_Tracked_02_AA_F"
-
-	//"O_MRAP_02_hmg_F",
-	//"O_MRAP_02_hmg_F",
-	//"O_MRAP_02_gmg_F",
-	//"O_APC_Tracked_02_cannon_F",
-	//"O_APC_Wheeled_02_rcws_v2_F",
-	//"O_APC_Tracked_02_cannon_F",
-	//"O_APC_Wheeled_02_rcws_v2_F",
-	//"O_MBT_02_cannon_F",
-	//"O_MBT_02_cannon_F",
-	//"O_APC_Tracked_02_AA_F",
-	//"O_MBT_04_cannon_F",
-	//"O_MBT_04_command_F"
 ];
 
 opfor_vehicles_low_intensity = [
@@ -125,14 +86,6 @@ opfor_vehicles_low_intensity = [
 	"O_MRAP_02_hmg_F",
 	"O_APC_Tracked_02_cannon_F",
 	"O_APC_Tracked_02_30mm_lxWS"
-
-	//"O_APC_Tracked_02_cannon_F",
-	//"O_APC_Wheeled_02_rcws_v2_F",
-	//"O_MRAP_02_hmg_F",
-	//"O_MRAP_02_hmg_F",
-	//"O_MRAP_02_gmg_F",
-	//"O_LSV_02_armed_F",
-	//"O_LSV_02_AT_F"
 ];
 
 opfor_battlegroup_vehicles = [
@@ -153,19 +106,6 @@ opfor_battlegroup_vehicles = [
 	"Aegis_O_A_Heli_EC_02_RF",
 	"O_APC_Wheeled_02_rcws_v2_F",
 	"O_Heli_Transport_04_covered_F"
-
-	//"O_MRAP_02_hmg_F",
-	//"O_MRAP_02_gmg_F",
-	//"O_MRAP_02_hmg_F",
-	//"O_APC_Tracked_02_cannon_F",
-	//"O_APC_Wheeled_02_rcws_v2_F",
-	//"O_MBT_02_cannon_F",
-	//"O_MBT_02_cannon_F",
-	//"O_APC_Tracked_02_AA_F",
-	//"O_Heli_Attack_02_dynamicLoadout_F",
-	//"O_T_VTOL_02_infantry_F",
-	//"O_MBT_04_cannon_F",
-	//"O_MBT_04_command_F"
 ];
 
 opfor_battlegroup_vehicles_low_intensity = [
@@ -177,15 +117,6 @@ opfor_battlegroup_vehicles_low_intensity = [
 	"O_Heli_Transport_04_covered_F",
 	"O_Heli_Transport_04_bench_F",
 	"O_APC_Tracked_02_cannon_F"
-
-	//"O_APC_Tracked_02_cannon_F",
-	//"O_APC_Wheeled_02_rcws_v2_F",
-	//"O_MBT_02_cannon_F",
-	//"O_MRAP_02_hmg_F",
-	//"O_MRAP_02_hmg_F",
-	//"O_MRAP_02_gmg_F",
-	//"O_LSV_02_armed_F",
-	//"O_LSV_02_AT_F"
 ];
 
 opfor_troup_transports_truck = [
@@ -197,10 +128,6 @@ opfor_troup_transports_truck = [
 	"O_Pickup_rf",
 	"O_Truck_03_transport_F",
 	"O_Truck_03_covered_F"
-
-	//opfor_transport_truck,
-	//"O_Truck_03_covered_F",
-	//"O_Truck_02_covered_F"
 ];
 
 opfor_troup_transports_heli = [
@@ -211,13 +138,6 @@ opfor_troup_transports_heli = [
 	"O_Heli_Transport_04_covered_F",
 	"O_Heli_Transport_04_bench_F",
 	"O_VTOL_02_infantry_dynamicLoadout_F"
-
-	//opfor_transport_helo,
-	//"O_Heli_Light_02_unarmed_F",
-	//"O_Heli_Light_02_dynamicLoadout_F",
-	//"O_Heli_Attack_02_dynamicLoadout_F",
-	//"O_Heli_Transport_04_covered_F",
-	//"O_T_VTOL_02_infantry_F"
 ];
 
 opfor_air = [
@@ -231,13 +151,6 @@ opfor_air = [
 	"O_Plane_Fighter_02_F",
 	"O_Plane_CAS_02_dynamicLoadout_F",
 	"O_VTOL_02_infantry_dynamicLoadout_F"
-
-	//"O_Heli_Light_02_dynamicLoadout_F",
-	//"O_Heli_Attack_02_dynamicLoadout_black_F",
-	//"O_Heli_Attack_02_dynamicLoadout_F",
-	//"O_T_VTOL_02_vehicle_F",
-	//"O_Plane_CAS_02_F",
-	//"O_Plane_Fighter_02_F"
 ];
 
 opfor_statics = [

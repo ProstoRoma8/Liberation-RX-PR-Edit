@@ -225,12 +225,7 @@ whitelisted_from_arsenal = [
     "PR_H_Booniehat_MM14_hs",
     "PR_H_Helmet_Virtus_Cover_MM14_F",
     "PR_H_MilCap_MM14",
-
-    "SOF_U_I_SFFatigues_mm14",
-    "SOF_U_I_SFFatigues_Shortsleeve_mm14",
-    "SOF_U_I_SFFatigues_mm14_sand",
-    "SOF_U_I_SFFatigues_Shortsleeve_mm14_sand",
-
+    
     "JCA_H_Helmet_Heli_01_crew_black_F",
     "JCA_H_Helmet_Heli_01_crew_olive_F",
     "JCA_H_Helmet_Heli_01_pilot_black_F",

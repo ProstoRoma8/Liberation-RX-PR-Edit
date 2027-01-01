@@ -10,7 +10,6 @@ private _fixed_price = LOADOUT_fixed_price + [
 	["gx_deployable_magazine_honeybadger_ugv_at_green", 50],
 	["gx_uavbattery", 5],
 	["krzycac_computer_artillerycomputer", 100]
-	//["launch_o_vorona_brown_f" , 200]
 ];
 
 private _expensive_items = LOADOUT_expensive_items + [
